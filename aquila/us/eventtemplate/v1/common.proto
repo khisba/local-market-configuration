@@ -51,7 +51,7 @@ message Common {
     YEARS_35_TO_54 = 2;
     YEARS_55_PLUS = 3;
   }
-  
+
   // Replaced by `age_group_v2` from version 5.
   AgeGroup age_group = 2 [(.wfa.measurement.api.v2alpha.template_field) = {
     display_name: "Age Group"
